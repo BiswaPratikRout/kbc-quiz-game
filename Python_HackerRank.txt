@@ -1,0 +1,153 @@
+
+HACKERRANK PYTHON PROBLEMS
+Total: 115 Problems | 17 Categories
+
+1. INTRODUCTION
+1. Say "Hello, World!" With Python
+2. Python If-Else
+3. Arithmetic Operators
+4. Python: Division
+5. Loops
+6. Write a function
+7. Print Function
+
+2. BASIC DATA TYPES
+8. List Comprehensions
+9. Find the Runner-Up Score!
+10. Nested Lists
+11. Finding the percentage
+12. Lists
+13. Tuples
+
+3. STRINGS
+14. sWAP cASE
+15. String Split and Join
+16. What's Your Name?
+17. Mutations
+18. Find a string
+19. String Validators
+20. Text Alignment
+21. Text Wrap
+22. Designer Door Mat
+23. String Formatting
+24. Alphabet Rangoli
+25. Capitalize!
+26. The Minion Game
+27. Merge the Tools!
+
+4. SETS
+28. Introduction to Sets
+29. No Idea!
+30. Symmetric Difference
+31. Set .add()
+32. Set .discard(), .remove() & .pop()
+33. Set .union() Operation
+34. Set .intersection() Operation
+35. Set .difference() Operation
+36. Set .symmetric_difference() Operation
+37. Set Mutations
+38. The Captain's Room
+39. Check Subset
+40. Check Strict Superset
+
+5. MATH
+41. Polar Coordinates
+42. Find Angle MBC
+43. Triangle Quest 2
+44. Mod Divmod
+45. Power - Mod Power
+46. Integers Come In All Sizes
+47. Triangle Quest
+
+6. ITERTOOLS
+48. itertools.product()
+49. itertools.permutations()
+50. itertools.combinations()
+51. itertools.combinations_with_replacement()
+52. Compress the String!
+53. Iterables and Iterators
+54. Maximize It!
+
+7. COLLECTIONS
+55. collections.Counter()
+56. DefaultDict Tutorial
+57. Collections.namedtuple()
+58. Collections.OrderedDict()
+59. Word Order
+60. Collections.deque()
+61. Company Logo
+62. Piling Up!
+
+8. DATE AND TIME
+63. Calendar Module
+64. Time Delta
+
+9. ERRORS AND EXCEPTIONS
+65. Exceptions
+66. Incorrect Regex
+
+10. CLASSES
+67. Classes: Dealing with Complex Numbers
+68. Class 2 - Find the Torsional Angle
+
+11. BUILT-INS
+69. Zipped!
+70. Input()
+71. Python Evaluation
+72. Athlete Sort
+73. Any or All
+74. ginortS
+
+12. PYTHON FUNCTIONALS
+75. Map and Lambda Function
+76. Validating Email Addresses With a Filter
+77. Reduce Function
+
+13. REGEX AND PARSING
+78. Detect Floating Point Number
+79. Re.split()
+80. Group(), Groups() & Groupdict()
+81. Re.findall() & Re.finditer()
+82. Re.start() & Re.end()
+83. Regex Substitution
+84. Validating Roman Numerals
+85. Validating phone numbers
+86. Validating and Parsing Email Addresses
+87. Hex Color Code
+88. HTML Parser - Part 1
+89. HTML Parser - Part 2
+90. Detect HTML Tags, Attributes and Attribute Values
+91. Validating UID
+92. Validating Credit Card Numbers
+93. Validating Postal Codes
+94. Matrix Script
+
+14. XML
+95. XML 1 - Find the Score
+96. XML2 - Find the Maximum Depth
+
+15. CLOSURES AND DECORATORS
+97. Standardize Mobile Number Using Decorators
+98. Decorators 2 - Name Directory
+
+16. NUMPY
+99. Arrays
+100. Shape and Reshape
+101. Transpose and Flatten
+102. Concatenate
+103. Zeros and Ones
+104. Eye and Identity
+105. Array Mathematics
+106. Floor, Ceil and Rint
+107. Sum and Prod
+108. Min and Max
+109. Mean, Var, and Std
+110. Dot and Cross
+111. Inner and Outer
+112. Polynomials
+113. Linear Algebra
+
+17. DEBUGGING
+114. Words Score
+115. Default Arguments
+
